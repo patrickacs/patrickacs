@@ -12,7 +12,7 @@
   <a href="https://www.patrickacs.com"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-C1440E?style=for-the-badge&logo=vercel&logoColor=FAF2E7&labelColor=C1440E"></a>
   <a href="https://www.linkedin.com/in/patrickasantos/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-C1440E?style=for-the-badge&logo=linkedin&logoColor=FAF2E7&labelColor=C1440E"></a>
   <a href="https://www.behance.net/patrickandeson"><img alt="Behance" src="https://img.shields.io/badge/BEHANCE-C1440E?style=for-the-badge&logo=behance&logoColor=FAF2E7&labelColor=C1440E"></a>
-  <a href="mailto:pandersomm@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-C1440E?style=for-the-badge&logo=maildotru&logoColor=FAF2E7&labelColor=C1440E"></a>
+  <a href="mailto:pandersomm@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-C1440E?style=for-the-badge&logo=gmail&logoColor=FAF2E7&labelColor=C1440E"></a>
 </p>
 
 <br>
@@ -66,15 +66,15 @@ I care about two things most engineers treat as separate concerns: **what it cos
 <table>
 <tr>
 <td width="90"><samp><b>FRONT</b></samp></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs,figma&theme=light" height="42"></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs,figma&theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs,figma&theme=light" height="42"></picture></td>
 </tr>
 <tr>
 <td width="90"><samp><b>BACK</b></samp></td>
-<td><img src="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,redis,prisma,python&theme=light" height="42"></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,redis,prisma,python&theme=dark"><img src="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,redis,prisma,python&theme=light" height="42"></picture></td>
 </tr>
 <tr>
 <td width="90"><samp><b>INFRA</b></samp></td>
-<td><img src="https://skillicons.dev/icons?i=kubernetes,docker,nginx,ansible,githubactions,gcp&theme=light" height="42"></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,docker,nginx,ansible,githubactions,gcp&theme=dark"><img src="https://skillicons.dev/icons?i=kubernetes,docker,nginx,ansible,githubactions,gcp&theme=light" height="42"></picture></td>
 </tr>
 </table>
 
@@ -108,44 +108,38 @@ I care about two things most engineers treat as separate concerns: **what it cos
 
 ## <samp>005 &nbsp;·&nbsp; METRICS</samp>
 
-<!-- ─────────────────────────────────────────────────────────────────────
-     SELF-HOST: troque  github-readme-stats.vercel.app  pelo seu dominio
-     Vercel nos 2 blocos abaixo. Enquanto nao trocar, esses 2 cards vao
-     quebrar de vez em quando (rate limit da instancia publica).
-     ───────────────────────────────────────────────────────────────────── -->
+<!-- Cards gerados pelo workflow .github/workflows/profile.yml no branch `output`
+     (sem depender da instancia publica do github-readme-stats). -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=patrickacs&show_icons=true&count_private=true&border_radius=0&hide_title=true&card_width=450&bg_color=0D0C0B&text_color=8C8378&icon_color=FF6A3D&border_color=2E2924&ring_color=FF6A3D&cache_seconds=86400">
-    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=patrickacs&show_icons=true&count_private=true&border_radius=0&hide_title=true&card_width=450&bg_color=FAF2E7&text_color=44403C&icon_color=C1440E&border_color=DCCEB8&ring_color=C1440E&cache_seconds=86400">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickacs/patrickacs/output/stats-dark.svg">
+    <img height="170" alt="GitHub stats" src="https://raw.githubusercontent.com/patrickacs/patrickacs/output/stats-light.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=patrickacs&layout=compact&langs_count=8&hide=html,css,scss&border_radius=0&card_width=330&title_color=F5EDE1&bg_color=0D0C0B&text_color=8C8378&border_color=2E2924&cache_seconds=86400">
-    <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patrickacs&layout=compact&langs_count=8&hide=html,css,scss&border_radius=0&card_width=330&title_color=14110E&bg_color=FAF2E7&text_color=44403C&border_color=DCCEB8&cache_seconds=86400">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickacs/patrickacs/output/top-langs-dark.svg">
+    <img height="170" alt="Top languages" src="https://raw.githubusercontent.com/patrickacs/patrickacs/output/top-langs-light.svg">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=patrickacs&border_radius=0&date_format=M%20j%5B%2C%20Y%5D&background=0D0C0B&border=2E2924&stroke=2E2924&ring=FF6A3D&fire=FF6A3D&currStreakNum=F5EDE1&currStreakLabel=FF6A3D&sideNums=F5EDE1&sideLabels=8C8378&dates=6B6259">
-    <img width="72%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=patrickacs&border_radius=0&date_format=M%20j%5B%2C%20Y%5D&background=FAF2E7&border=DCCEB8&stroke=DCCEB8&ring=C1440E&fire=C1440E&currStreakNum=14110E&currStreakLabel=C1440E&sideNums=14110E&sideLabels=57534E&dates=A8A29E">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=patrickacs&border_radius=0&date_format=M%20j%5B%2C%20Y%5D&background=0D0C0B&border=2E2924&stroke=2E2924&ring=FF6A3D&fire=FF6A3D&currStreakNum=F5EDE1&currStreakLabel=FF6A3D&sideNums=F5EDE1&sideLabels=8C8378&dates=8C8378">
+    <img width="72%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=patrickacs&border_radius=0&date_format=M%20j%5B%2C%20Y%5D&background=FAF2E7&border=DCCEB8&stroke=DCCEB8&ring=C1440E&fire=C1440E&currStreakNum=14110E&currStreakLabel=C1440E&sideNums=14110E&sideLabels=44403C&dates=7A6F62">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=patrickacs&custom_title=Contribution%20Activity&hide_border=true&radius=0&area=true&bg_color=0D0C0B&color=F5EDE1&title_color=F5EDE1&line=FF6A3D&point=F5EDE1&area_color=FF6A3D">
-    <img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=patrickacs&custom_title=Contribution%20Activity&hide_border=true&radius=0&area=true&bg_color=FAF2E7&color=14110E&title_color=14110E&line=C1440E&point=14110E&area_color=C1440E">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=patrickacs&custom_title=Contribution%20Activity&hide_border=true&radius=0&area=true&bg_color=0D0C0B&color=8C8378&title_color=F5EDE1&line=FF6A3D&point=F5EDE1&area_color=FF6A3D">
+    <img width="100%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=patrickacs&custom_title=Contribution%20Activity&hide_border=true&radius=0&area=true&bg_color=FAF2E7&color=44403C&title_color=14110E&line=C1440E&point=14110E&area_color=C1440E">
   </picture>
 </div>
 
-<!-- Hoje so existe a versao clara no branch `output`. Depois de rodar o
-     workflow novo (que gera a `-dark` tambem), troque este bloco por:
-     <picture>
-       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickacs/patrickacs/output/github-contribution-grid-snake-dark.svg">
-       <img width="100%" alt="Contribution grid" src="https://raw.githubusercontent.com/patrickacs/patrickacs/output/github-contribution-grid-snake.svg">
-     </picture>                                                          -->
 <div align="center">
-  <img width="100%" alt="Contribution grid" src="https://raw.githubusercontent.com/patrickacs/patrickacs/output/github-contribution-grid-snake.svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patrickacs/patrickacs/output/github-contribution-grid-snake-dark.svg">
+    <img width="100%" alt="Contribution grid" src="https://raw.githubusercontent.com/patrickacs/patrickacs/output/github-contribution-grid-snake.svg">
+  </picture>
 </div>
 
 <br>

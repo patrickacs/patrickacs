@@ -1,0 +1,90 @@
+name: profile assets
+
+# Gera tudo que o README puxa do branch `output`:
+#   - cobrinha (clara + escura) nas cores da paleta terracota
+#   - cards de stats e linguagens (claro + escuro), sem depender da
+#     instancia publica github-readme-stats.vercel.app (que vive dando rate limit)
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # ── Cobrinha ────────────────────────────────────────────────────────
+      # color_dots = 5 cores: [sem contribuicao, nivel 1, 2, 3, 4]
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#14110E&color_dots=#EFE6D8,#F2C4A8,#E3875B,#C1440E,#7A2A08
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#F5EDE1&color_dots=#1C1916,#4A2416,#8A3414,#D0521C,#FF6A3D
+
+      # ── Cards de stats ─────────────────────────────────────────────────
+      # Para contar repos privados, crie um secret STATS_TOKEN (PAT classic
+      # com escopos `repo` e `read:user`). Sem ele, usa o GITHUB_TOKEN e
+      # conta so o que e publico.
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: dist/stats-light.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&hide_title=true&border_radius=0&card_width=450&bg_color=FAF2E7&text_color=44403C&icon_color=C1440E&border_color=DCCEB8&ring_color=C1440E
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          path: dist/stats-dark.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&hide_title=true&border_radius=0&card_width=450&bg_color=0D0C0B&text_color=8C8378&icon_color=FF6A3D&border_color=2E2924&ring_color=FF6A3D
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&hide_title=true&border_radius=0&card_width=330&bg_color=FAF2E7&text_color=44403C&border_color=DCCEB8
+
+      - name: Top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&hide_title=true&border_radius=0&card_width=330&bg_color=0D0C0B&text_color=8C8378&border_color=2E2924
+
+      # ── Publica no branch output ───────────────────────────────────────
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # O GitHub desliga workflows agendados depois de 60 dias sem commit no repo
+  # (foi o que aconteceu com o antigo main.yml). Isto reativa via API, sem
+  # commit de mentira.
+  keepalive:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - uses: liskin/gh-workflow-keepalive@v1
