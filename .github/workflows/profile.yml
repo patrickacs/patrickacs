@@ -58,7 +58,7 @@ jobs:
           card: top-langs
           path: dist/top-langs-light.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&hide_title=true&border_radius=0&card_width=330&bg_color=FAF2E7&text_color=44403C&border_color=DCCEB8
+          options: username=${{ github.repository_owner }}&layout=donut&langs_count=8&hide=html,css,scss&hide_title=true&border_radius=0&card_width=330&bg_color=FAF2E7&text_color=44403C&border_color=DCCEB8
 
       - name: Top languages card (dark)
         uses: stats-organization/github-readme-stats-action@v2
@@ -66,7 +66,7 @@ jobs:
           card: top-langs
           path: dist/top-langs-dark.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&hide_title=true&border_radius=0&card_width=330&bg_color=0D0C0B&text_color=8C8378&border_color=2E2924
+          options: username=${{ github.repository_owner }}&layout=donut&langs_count=8&hide=html,css,scss&hide_title=true&border_radius=0&card_width=330&bg_color=0D0C0B&text_color=8C8378&border_color=2E2924
 
       # ── Publica no branch output ───────────────────────────────────────
       - name: Publish to output branch
